@@ -23,6 +23,8 @@ require('lazy').setup {
   require 'plugins.autoformatting',
   require 'plugins.alpha',
   require 'plugins.indent-guide',
-  require 'plugins.misc',
+  require 'plugins.gitsigns',
   require 'plugins.vimtex',
+  require 'plugins.lazygit',
+  require 'plugins.misc',
 }
