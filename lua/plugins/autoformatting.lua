@@ -25,7 +25,8 @@ return {
 
     local sources = {
       diagnostics.checkmake,
-      formatting.prettier.with { filetypes = { 'html', 'json', 'yaml', 'markdown' } },
+      -- removed markdown cause it was being annoying with indentations
+      formatting.prettier.with { filetypes = { 'html', 'json', 'yaml' } },
       formatting.stylua,
       formatting.shfmt.with { args = { '-i', '4' } },
       formatting.terraform_fmt,

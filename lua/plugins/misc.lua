@@ -36,4 +36,34 @@ return {
       require('colorizer').setup()
     end,
   },
+  {
+    -- Markdown preview
+    'OXY2DEV/markview.nvim',
+    lazy = false,
+    dependencies = {
+      'nvim-treesitter/nvim-treesitter',
+      'nvim-tree/nvim-web-devicons',
+    },
+    config = function()
+      require('markview').setup {
+        preview = { enable = true },
+      }
+      vim.keymap.set('n', '<leader>sv', '<cmd>Markview splitToggle<cr>', { desc = 'Toggle splitview' })
+    end,
+  },
+  {
+    -- Live preview for html pages
+    'brianhuster/live-preview.nvim',
+    dependencies = {
+      'nvim-telescope/telescope.nvim',
+    },
+    opts = {
+      port = 5500,
+      browser = 'default',
+      dynamic_root = false,
+      sync_scroll = true,
+      picker = '',
+      address = '127.0.0.1',
+    },
+  },
 }
