@@ -11,6 +11,7 @@ return {
           python = { 'ruff_format', 'ruff_organize_imports' },
           javascript = { 'prettier' },
           typescript = { 'prettier' },
+          typescriptreact = { 'prettier' },
           css = { 'prettier' },
           html = { 'prettier' },
           json = { 'prettier' },
@@ -36,6 +37,7 @@ return {
       lint.linters_by_ft = {
         javascript = { 'eslint_d' },
         typescript = { 'eslint_d' },
+        typescriptreact = { 'eslint_d' },
         makefile = { 'checkmake' },
       }
 
