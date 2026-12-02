@@ -12,14 +12,21 @@ return {
           javascript = { 'prettier' },
           typescript = { 'prettier' },
           typescriptreact = { 'prettier' },
+          astro = { 'prettier' },
           css = { 'prettier' },
           html = { 'prettier' },
+          htmldjango = { 'prettier' },
           json = { 'prettier' },
           yaml = { 'prettier' },
           sh = { 'shfmt' },
           tex = { 'tex-fmt' },
           terraform = { 'terraform_fmt' },
         },
+        -- formatters = {
+        --   ['tex-fmt'] = {
+        --     prepend_args = { '--wrap', '0' },
+        --   },
+        -- },
         format_on_save = {
           lsp_fallback = true,
           async = false,
